@@ -123,7 +123,11 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="FileSorter.cpp" />
     <ClCompile Include="Splice Manager.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="FileSorter.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
